@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techsturd | Your Personal Stylist</title>
+    <link rel="stylesheet" href="fest.css">
+    <script src="fest.js" defer></script>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+</head>
+<body>
+    <div class="glass-container">
+        <header>
+            <span class="badge">AI Powered</span>
+            <h1>Curate Your Style</h1>
+            <p>Define your look through subtle details.</p>
+        </header>
+
+        <form id="styleForm" onsubmit="return false;">
+            <div class="grid-form">
+                <div class="input-group">
+                    <label>Skin Tone Undertone</label>
+                    <div class="custom-select-wrapper">
+                        <select id="skinTone">
+                            <option value="warm">Warm / Golden</option>
+                            <option value="cool">Cool / Rosy</option>
+                            <option value="neutral">Neutral Balance</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Signature Accent</label>
+                    <select id="favColor">
+                        <option value="Navy Blue">Midnight Navy</option>
+                        <option value="Crimson Red">Bordeaux Crimson</option>
+                        <option value="Sage Green">Muted Sage</option>
+                        <option value="Beige">Sand Beige</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>The Occasion</label>
+                    <select id="occasion">
+                        <option value="formal">Black Tie / Gala</option>
+                        <option value="casual">Weekend Minimalist</option>
+                        <option value="work">Corporate Chic</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Fit Preference</label>
+                    <select id="size">
+                        <option value="Oversized">Relaxed / Oversized</option>
+                        <option value="Tailored">Tailored / Slim</option>
+                        <option value="Standard">Standard Fit</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="button" class="btn-main" onclick="generateOutfit()">
+                <span>Generate Recommendations</span>
+                <div class="btn-glow"></div>
+            </button>
+        </form>
+
+        <div id="result" class="result-section">
+            <hr class="subtle-hr">
+            <div class="outfit-card">
+                <div id="outfitImage" class="outfit-img-placeholder"></div>
+                <div class="outfit-info">
+                    <h3 id="outfitTitle">Awaiting Selection...</h3>
+                    <p id="outfitDesc">Choose your details above to see the magic.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
